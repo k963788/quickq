@@ -16,16 +16,18 @@ if product_name:
     # Store URLs
     urls = {
         "Blinkit": f"https://blinkit.com/s/?q={query}",
-        "BigBasket": f"https://www.bigbasket.com/ps/?q={query}",
+        #"BigBasket": f"https://www.bigbasket.com/ps/?q={query}",
+        "BigBasket": f"https://www.bigbasket.com/ps/?q={query}&nc=as",
         "Amazon Now": f"https://www.amazon.in/tez/browse/search?qcbrand=qqfsWw9RkO&searchKeyword={query}",
         "Flipkart Minutes": f"https://www.flipkart.com/search?q={query}&otracker=search&otracker1=search&marketplace=HYPERLOCAL&as-show=on&as=off&pageUID",
         "Swiggy Instamart": f"https://www.swiggy.com/instamart/search?custom_back=true&query={query}",
         "JioMart": f"https://www.jiomart.com/products?q={query}&searchtype=standard",
+        "Zepto": f"https://www.zepto.com/search?query={query}",
         #"Zepto": f"https://www.zeptonow.com/search?q={query}", 
         "DMart": f"https://www.dmart.in/search?searchTerm={query}",
-        "Myntra Now": f"https://www.myntra.com/{query}?rawQuery={query}",
-        "Flipkart": f"https://www.flipkart.com/search?q={query}&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=on&as=off",
-        "Amazon": f"https://www.amazon.in/s?k={query}&crid=2MA97NNCXN5KZ&sprefix=simple%2Caps%2C426&ref=nb_sb_noss_1"
+        #"Myntra Now": f"https://www.myntra.com/{query}?rawQuery={query}",
+        #"Flipkart": f"https://www.flipkart.com/search?q={query}&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=on&as=off",
+        #"Amazon": f"https://www.amazon.in/s?k={query}&crid=2MA97NNCXN5KZ&sprefix=simple%2Caps%2C426&ref=nb_sb_noss_1"
     }
 
     st.subheader(f"Results for '{product_name.title()}'")
